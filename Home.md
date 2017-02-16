@@ -61,7 +61,7 @@ Here I describe my changes to the `dotfiles` script. My intention here is to kee
   git clone --recursive git://github.com/${github_user:-sinewalker}/dotfiles.git $DOTFILES
 ```
 
- * at the very start of the `dotfiles`, if we are running without the "`source`" option, the script prints a banner and link to Ben Alman's web site. I've removed this.
+ * at the very start of the `dotfiles`, if we are running without the "`source`" option, the script prints a banner and link to Ben Alman's web site. I've removed this
 
 ### `.bashrc`
 
