@@ -61,13 +61,13 @@ Here I describe my changes to the `dotfiles` script. My intention here is to kee
   git clone --recursive git://github.com/${github_user:-sinewalker}/dotfiles.git $DOTFILES
 ```
 
- * at the very start of the `dotfiles`, if we are running without the "`source`" option, the script prints a banner and link to Ben Alman's web site. I've removed this
+ * I have removed the banner from the very start of the `dotfiles`, that prints with a link to Ben Alman's web site if we are running without the "`source`" option
 
 ### `.bashrc`
 
  * added `lssrc` alias to list the files in `${DOTFILES}/source` which are picked up by the existing `src` alias
 
-   The `src` alias has an optional parameter to specify a specific file to source, and my `lssrc` just lists what you can specify, using the same globbing pattern that `src` does (so it only picks up `${DOTFILES}/source/*.sh`; any other files in there will be skipped). It lists them without the `.sh` extension to be clear about how you specify it to `src`.
+   The `src` alias has an optional parameter to specify a file to source, and my `lssrc` just lists what you can source, using the same globbing pattern that `src` does (so it only picks up `${DOTFILES}/source/*.sh`; any other files in there will be skipped). It lists them without the `.sh` extension to be clear about how you specify it to `src`.
 
 ### linking
 
