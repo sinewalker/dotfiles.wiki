@@ -14,7 +14,7 @@ Planned support (as of 2017-02-17)
   * RedHat 6 (_System V_ and `yum`)
   * RedHat 7+ (_systemd_ and `dnf`)
 
-While each is a _Unix_, they all differ in the flavour of command-line utilities and how you install applications, even amoung the various _Linux_ operating systems.  The project aims to work on all of these.
+While each is a _Unix_, they all differ in the flavour of command-line utilities and how you install applications, even among the various _Linux_ operating systems.  The project aims to work on all of these.
 
 TODO: As these notes expand, this page will likely become an overview and the details will be in sub-pages of the wiki.
 
