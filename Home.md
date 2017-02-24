@@ -62,7 +62,7 @@ Here I describe my changes to the `dotfiles` script. My intention here is to kee
   git clone --recursive git://github.com/${github_user:-sinewalker}/dotfiles.git $DOTFILES
 ```
 
- * I have removed the banner from the very start of the `dotfiles`, that prints with a link to Ben Alman's web site if we are running without the "`source`" option
+ * I have updated the banner at the very start of `dotfiles`, that prints with a link to Ben Alman's web site if we are running without the "`source`" option. It retains this and his copyright notice, and add's my own
 
 ### `.bashrc`
 
@@ -70,9 +70,11 @@ Here I describe my changes to the `dotfiles` script. My intention here is to kee
 
    The `src` alias has an optional parameter to specify a file to source, and my `lssrc` just lists what you can source, using the same globbing pattern that `src` does (so it only picks up `${DOTFILES}/source/*.sh`; any other files in there will be skipped). It lists them without the `.sh` extension to be clear about how you specify it to `src`.
 
+ * added bash completion function for `src` which picks valid `source/*.sh` files formatted so that `src` can source them
+
 ### linking
 
-_No changes yet_.  **But Note** that I include `~/.config` in this project, but not everything that stores configuration in `$XDG_CONFIG_BASE` is being tracked by _dotfiles_. So the project's `.gitignore` explicitly _excludes all children_ of `link/.config/` _except_ for particular utilities (currently only Midnight Commander).
+_No changes yet_.  **But Note** -- I include `~/.config` in this project, but not everything that stores configuration in `$XDG_CONFIG_BASE` is being tracked by _dotfiles_. So the project's `.gitignore` explicitly _excludes all children_ of `link/.config/` _except_ for particular utilities (currently only Midnight Commander).
 
 It means that when you first run `dotfiles` to clone and install the project, you will want to review the `backups` directory and copy/move other settings back into `~/.config`.
 
@@ -94,11 +96,27 @@ TODO:  This should be done for you by `dotfiles` when it replaces that folder. I
 
  * added `is_exe` to test whether it's argument is an executable command (any kind: file, alias, function...). I use this quite a bit in my `source` files for detecting if a command is going to work
 
+ * added `error` and `usage` functions for shell functions to use in reporting usage errors.  Based upon my "self-documetning shell functions" pattern to use `$FUNCDESC` variables, which is modeled off Emacs' use of docstrings.
+
+##### planned enhancements
+
+Eventually all functions in `dotfiles` will be updated to move their comment lines into `$FUNCDESC` so that `whence funcname` shows descriptive details.  Any functions or aliases founnd in `source/*` or `init/*` which are of global use will also be folded into `dotfiles`, and all non-trivial functions in the entire project will adopt this `$FUNCDESC` pattern.
+
+Also all functions that are implementation helpers will be renamed to start with an two underscores, e.g. the prompt helpers `prompt_thing` will be renamed to `__prompt_thing` to indicate they are not meant for interactive use. They will also may not have `$FUNCDESC` if they're trivial.
+
+
 #### macOS/OS X
 
  * in `init/20_osx_homebrew.sh`; added `brew_install_special_recipe` and `brew_reinstall_special_recipe` to install Homebrew recipies with options (i.e. to allow turning on options that the recipe leaves out by default)
 
  * in `init/30_osx_homebrew_recipies.sh`; a _policy_ change that is worth noting here:  I make a call to the existing `brew_tap_kegs` function from `init/20_osx_homebrew.sh` to tap kegs used by recipes, as was already done for the casks in `init/30_osx_homebrew_casks.sh`
+
+#### global inits 
+
+ * added `init/50_python.sh` to initialise/install Python (with support for virtual environments and Anaconda also)
+ * change `init/50_node.sh` and `init/50_ruby.sh` to store virtual environments under `${HOME}/lib` rather than within ${DOTFILES}
+
+Global inits must work on all supported platforms, or else be renamed to include the OS, like with homebrew.
 
 ## Personal preferences
 
