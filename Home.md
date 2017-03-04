@@ -139,19 +139,19 @@ TODO:  This should be done for you by `dotfiles` when it replaces that folder. I
 
 Eventually all functions in `dotfiles` will be updated to move their comment lines into `$FUNCDESC` so that `whence funcname` shows descriptive details.  Any functions or aliases founnd in `source/*` or `init/*` which are of global use will also be folded into `dotfiles`, and all non-trivial functions in the entire project will adopt this `$FUNCDESC` pattern.
 
-Also all functions that are implementation helpers will be renamed to start with an two underscores, e.g. the prompt helpers `prompt_thing` will be renamed to `__prompt_thing` to indicate they are not meant for interactive use. They will also may not have `$FUNCDESC` if they're trivial.
+Also all functions that are _implementation helpers_ will be renamed to start with _two underscores_, e.g. the prompt helpers `prompt_thing` will be renamed to `__prompt_thing` to indicate they are not meant for interactive use. They also may not have `$FUNCDESC` if they're trivial.
 
 
 #### macOS/OS X
 
- * in `init/20_osx_homebrew.sh`; added `brew_install_special_recipe` and `brew_reinstall_special_recipe` to install Homebrew recipies with options (i.e. to allow turning on options that the recipe leaves out by default)
+ * in `init/20_osx_homebrew.sh`; added `brew_install_special_recipe`, `brew_reinstall_special_recipe` and `brew_install_special_cask` `to install Homebrew recipies and casks with options (i.e. to allow turning on options that the recipe or cask leaves out by default)
 
- * in `init/30_osx_homebrew_recipies.sh`; a _policy_ change that is worth noting here:  I make a call to the existing `brew_tap_kegs` function from `init/20_osx_homebrew.sh` to tap kegs used by recipes, as was already done for the casks in `init/30_osx_homebrew_casks.sh`
+ * in `init/30_osx_homebrew_recipies.sh`; a _policy_ change that is worth noting here:  I make a call to the existing `brew_tap_kegs` function from `init/20_osx_homebrew.sh` to tap kegs used by _recipes_, as was already done for the _casks_ in `init/30_osx_homebrew_casks.sh`
 
 #### global inits 
 
  * added `init/50_python.sh` to initialise/install Python (with support for virtual environments and Anaconda also)
- * change `init/50_node.sh` and `init/50_ruby.sh` to store virtual environments under `${HOME}/lib` rather than within ${DOTFILES}
+ * change `init/50_node.sh` and `init/50_ruby.sh` to store virtual environments under `$HOME/lib` rather than within `$DOTFILES`
 
 Global inits must work on all supported platforms, or else be renamed to include the OS, like with homebrew.
 
