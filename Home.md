@@ -13,7 +13,7 @@ Planned support (as of 2017-02-17):
   * Raspbian
   * RedHat 7+ (using _systemd_ and `dnf`)
   * RedHat 6 (using _System V_ and `yum`)
-  * Microsoft Windows (_perhaps_ ... with either [Cygwin](https://www.cygwin.com/) or the [WSL](https://blogs.msdn.microsoft.com/wsl/), and package management with [https://chocolatey.org/](Chocolatey))
+  * Microsoft Windows (_perhaps_ ... with either [Cygwin](https://www.cygwin.com/) or the [WSL](https://blogs.msdn.microsoft.com/wsl/), and package management with [Chocolatey](https://chocolatey.org/))
 
 While each is a _Unix_, they all differ in the flavour of command-line utilities (BSD vs GNU) and how you install applications, even among the various _Linux_ operating systems.  The project aims to work for all of these.
 
