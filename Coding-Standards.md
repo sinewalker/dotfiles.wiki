@@ -20,7 +20,7 @@ Functions and variables should have the following naming conventions applied con
  * **always quote expansions**: `"${@}"`, `"${arr[@]}"`, `"${*}"`
  * ***usually* quote/wrap parameters**: `"{$1}"` (fixes spaces in param values)
  * use `--long-switch-names` for commands (e.g. GNU utilities), when they are available
- * only **interactive functions** need and should have `$FUNCDESC` (see #23)
+ * only **interactive functions** need and should have `$FUNCDESC` (see [#23](https://github.com/sinewalker/dotfiles/issues/23))
 
 ## What's an "interactive" function, or a private function? 
 
