@@ -32,3 +32,4 @@ There *are* cases where a building-block function also has interactive utility (
 
  * [Defensive Bash Programming](http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/)
  * [Bash-hackers:/syntax/Parameter Expansion](http://wiki.bash-hackers.org/syntax/pe)
+ * [Bash-hackers wiki](http://wiki.bash-hackers.org/start) (general tips/howto)
