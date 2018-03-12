@@ -33,3 +33,21 @@ There *are* cases where a building-block function also has interactive utility (
  * [Defensive Bash Programming](http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/)
  * [Bash-hackers:/syntax/Parameter Expansion](http://wiki.bash-hackers.org/syntax/pe)
  * [Bash-hackers wiki](http://wiki.bash-hackers.org/start) (general tips/howto)
+
+## Polyglot issues
+
+Generally this repository should be Shell script (Bash flavour).  The source code language distribution is currently about this:
+
+```
+    Shell 66.1% Ruby 16.1% Lua 9.5% Perl 5.3% Python 2.7% CSS 0.3% 
+```
+
+So it is now mostly Shell, which is better than when I raised Issue #6
+
+The script relies heavily on bash-isms.  I had to put a guard in place to prevent errors when sourcing in POSIX mode (Issue #32).
+
+The remaining dregg's of Ruby and Perl are located mainly in the scripts that live in the bin/ directory; inherited from Cowboy, and are not actually a concern since they are self-contained, not a part of the core workings of Dotfiles itself.
+
+The Lua is all Hammerspoon configuration, not an issue.
+
+The Python is a mixture of scripts in bin/ and some python helpers, also not an issue.
