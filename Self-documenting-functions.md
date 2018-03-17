@@ -1,13 +1,13 @@
 # Self documenting shell functions
 
-This idea came from languages like Java and particularly Python and Emacs Lisp:  It should be possible to query the system to learn how to use functions, what arguments the expect and what they return.
+This idea came from languages like Java and particularly Python and Emacs Lisp:  It should be possible to query the system to learn how to use functions, what arguments thep expect and what they return.
 
 To this end there are a few conventions used
 
 ## Coding conventions
 
- * Functions contain a local `$FUNCDESC` variable that desribes the function.
- * Only "interactive" functions that would be called from a command-line MUST have
+ * Functions contain a local `$FUNCDESC` variable that describes the function.
+ * Only "interactive" functions that would be called from a command-line MUST have a `$FUNCDESC`
  * See the [Coding Standards page](https://github.com/sinewalker/dotfiles/wiki/Coding-Standards) for details.
 
 
@@ -23,8 +23,20 @@ To this end there are a few conventions used
 
 ## Function `usage`
 
-There is a `usage` function [in dotfiles](https://github.com/sinewalker/dotfiles/blob/master/bin/dotfiles#L49) (self-documented) that can be used to show function usage with parameters.  Use that.
+There is a `usage` function [in 10_meta.sh](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L13) (self-documented) that can be used to show function usage with parameters.  Use that.
 
-## `describe` Functions
+## Meta-functions
 
-There is a `describe` function [in dotfiles](https://github.com/sinewalker/dotfiles/blob/master/bin/dotfiles#L68) which will print the first line of any `$FUNCDESC` that the function contains.
+There are functions on functions for exploring the code:
+
+### `functions`
+
+alias: `fns` lists all shell functions that have been `source`d.
+
+### `describe`
+
+The `describe` function [in 10_meta.sh](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L65) which will print the first line of any `$FUNCDESC` that the function contains. It also tells you which file the function was `source`d from.
+
+### `list`
+
+The `list` [function](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L90) (inspired by `LIST` from BASIC, and the `%list` magic of IPython) is like `describe` but it also shows the in-memory representation of the function, after it was `sourced` from the file.
