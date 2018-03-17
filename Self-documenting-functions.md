@@ -8,13 +8,13 @@ To this end there are a few conventions used
 
  * Functions contain a local `$FUNCDESC` variable that describes the function.
  * Only "interactive" functions that would be called from a command-line MUST have a `$FUNCDESC`
- * See the [Coding Standards page](https://github.com/sinewalker/dotfiles/wiki/Coding-Standards) for details.
-
+ * See below for more on this variable.
 
 ## The `$FUNCDESC` variable
 
- * Begins with a one-sentence description on a single line
- * Has any further explanation needed to use the function (focus on *what* and *why*, not *how*)
+ * The comment SHOULD begin with a single-line sentence that describes the function's purpose or action.
+ * Following the single descriptive sentence, the rest of the string MAY list details of any parameters or special pre-post conditions.
+ * The focus in this description SHOULD  be on *what* and *why*,  **not** *how*
 
 ### Why a `$FUNCDESC` variable?
 
