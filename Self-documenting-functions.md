@@ -44,4 +44,4 @@ The `describe` function [in 10_meta.sh](https://github.com/sinewalker/dotfiles/b
 
 ## `list`
 
-The `list` [function](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L90) (inspired by `LIST` from BASIC) is like `describe` but it also shows the in-memory representation of the function, after it was `sourced` from the file.
+The `list` [function](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L90) (inspired by `LIST` from BASIC) is like `describe` but it also shows the in-memory representation of the function, after it was `source`d from the file.
