@@ -34,7 +34,9 @@ There are functions on functions for exploring the code:
 
 ## `functions`
 
-alias: `fns` lists interactive shell functions that have been `source`d. With argument "-a" or "--all" list *all* functions (including those starting with an underscore `_`)
+alias: `fns` lists interactive shell functions that have been `source`d.
+
+With argument "-a" or "--all" list *all* functions (including those starting with an underscore `_`)
 
 ## `describe`
 
