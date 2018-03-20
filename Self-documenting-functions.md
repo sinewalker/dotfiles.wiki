@@ -6,9 +6,12 @@ To this end there are a few conventions used:
 
 ## Coding conventions
 
- * Functions contain a local `$FUNCDESC` variable that describes the function.
- * Only "interactive" functions that would be called from a command-line MUST have a `$FUNCDESC`
+ * Functions SHOULD contain a local `$FUNCDESC` variable that describes the function.
+ * Only "*interactive*" functions that would be called from a command-line MUST have a `$FUNCDESC`
  * See below for more on this variable.
+ * *Bash readline completion* function names MUST start with **one** (1) underscore: `_`
+ * Functions *not intended to be called interactively* MUST start with **two** (2) underscores: `__`
+
 
 ## The `$FUNCDESC` variable
 
@@ -31,7 +34,7 @@ There are functions on functions for exploring the code:
 
 ## `functions`
 
-alias: `fns` lists all shell functions that have been `source`d.
+alias: `fns` lists interactive shell functions that have been `source`d. With argument "-a" or "--all" list *all* functions (including those starting with an underscore `_`)
 
 ## `describe`
 
