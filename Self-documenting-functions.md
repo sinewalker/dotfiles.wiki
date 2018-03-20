@@ -40,8 +40,8 @@ With argument "-a" or "--all" list *all* functions (including those starting wit
 
 ## `describe`
 
-The `describe` function [in 10_meta.sh](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L65) which will print the first line of any `$FUNCDESC` that the function contains. It also tells you which file the function was `source`d from.
+The `describe` function [in 10_meta.sh](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L65) will print the *first line* of any `$FUNCDESC` that the function contains. It also tells you which file the function was `source`d from.
 
 ## `list`
 
-The `list` [function](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L90) (inspired by `LIST` from BASIC, and the `%list` magic of IPython) is like `describe` but it also shows the in-memory representation of the function, after it was `sourced` from the file.
+The `list` [function](https://github.com/sinewalker/dotfiles/blob/master/source/10_meta.sh#L90) (inspired by `LIST` from BASIC) is like `describe` but it also shows the in-memory representation of the function, after it was `sourced` from the file.
