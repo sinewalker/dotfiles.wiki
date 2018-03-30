@@ -7,9 +7,9 @@ In this wiki, the term _Unix_ refers to all the "unix-like" operating systems th
  * Apple Macintosh _macOS_ / _OS X_ / 10.11 _El Capitan_ and newer
  * Ubuntu 14
 
-Planned support (as of 2017-02-17):
+Planned support (as of 2018-03-31):
 
-  * openSUSE _LEAP_ 42 and newer
+  * openSUSE _LEAP_ 43 and newer, and Tumbleweed
   * Raspbian
   * RedHat 7+ (using _systemd_ and `dnf`)
   * RedHat 6 (using _System V_ and `yum`)
